@@ -1,1 +1,1 @@
-Welcome to the indikatoren wiki!
+Test
