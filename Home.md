@@ -1,1 +1,1 @@
-Welcome to the indikatoren wiki!
+Dokumentation von Tipps, Tricks und Spezialfällen rund um Highcharts
