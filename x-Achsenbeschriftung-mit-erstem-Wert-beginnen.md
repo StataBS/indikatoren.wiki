@@ -1,5 +1,11 @@
 ## x-Achsenbeschriftung anpassen, beginnend mit erstem Wert
+
+vorher:  
 ![grafik](https://user-images.githubusercontent.com/20966212/82808740-db4aa880-9e8a-11ea-96a8-aa506d463378.png)
+
+nachher:  
+![grafik](https://user-images.githubusercontent.com/20966212/82808846-19e06300-9e8b-11ea-8be3-ecf21622d555.png)
+
     xAxis: {
         tickInterval: 1,
         labels:{
