@@ -11,3 +11,7 @@ Geht leider nicht direkt (ausser über das einfügen einer URL), darum Umweg üb
 Den Issue NICHT speichern.
 
 Bsp: `![grafik](https://user-images.githubusercontent.com/20966212/82808740-db4aa880-9e8a-11ea-96a8-aa506d463378.png)`
+
+### Inhalte suchen:
+
+Im GitHub-Suchfeld links oben z.B. nach "intervall" suchen: `repo:StataBS/indikatoren intervall`
