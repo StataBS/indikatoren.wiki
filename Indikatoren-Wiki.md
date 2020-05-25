@@ -1,0 +1,1 @@
+Dokumentation von Tipps, Tricks und Spezialfällen rund um Highcharts.
