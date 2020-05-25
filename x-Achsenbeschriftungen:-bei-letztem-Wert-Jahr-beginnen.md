@@ -1,0 +1,24 @@
+**Problem:** Auf der x-Achse wird aus Platzgründen nur jedes zweite Jahr angeschrieben, trotzdem soll immer das aktuellste Jahr beschriftet sein. Wenn das erste Jahr gerade und das letzte ungerade ist (oder umgekehrt) funktioniert das nicht:
+
+**vorher:**  
+![grafik](https://user-images.githubusercontent.com/20966212/82816559-a7c44a00-9e9b-11ea-87ce-33d279f0d716.png)
+
+**nachher**  
+![grafik](https://user-images.githubusercontent.com/20966212/82816607-bca0dd80-9e9b-11ea-9d3f-c2fa1ae8a0f2.png)
+
+
+    //für beliebige Intervalle, startet Beschriftung immer rechts: 
+
+	xAxis: {
+		tickPositioner: function () {
+			var interval = 2,
+				ext = this.getExtremes(),
+				i = ext.dataMax,
+				pos = [i];
+			while (i >= ext.dataMin) pos.unshift(i = i - interval);
+			return pos;
+		}
+	},
+
+**Beispiel**  
+
