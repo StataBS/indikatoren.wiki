@@ -7,5 +7,5 @@ Oben rechts auf "New Page" klicken, Problem gut dokumentieren mit Code, Beispiel
 
 ### Bilder hochladen: 
 
-Geht leider nicht direkt, darum Umweg über einen neuen oder bestehenden "Issue" nehmen - dort Bild in ein Textfeld kopieren und die anschliessend angezeigte URL in den Wiki-Eintrag kopieren. 
+Geht leider nicht direkt (ausser über das einfügen einer URL), darum Umweg über einen neuen oder bestehenden "Issue" nehmen - dort Bild in ein Textfeld kopieren und die anschliessend angezeigte URL in den Wiki-Eintrag kopieren. 
 Den Issue NICHT speichern.
