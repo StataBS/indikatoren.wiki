@@ -1,3 +1,5 @@
+**Problem**: Die Legendeneinträge sind alle untereinander angeordnet, obwohl es eigentlich genügend Platz hätte, um sie in zwei Spalten anzuordnen.
+
 vorher:  
 ![image](https://user-images.githubusercontent.com/42339363/82870768-caed0900-9f30-11ea-9ca2-19d897a7d1e6.png)
 
@@ -17,4 +19,7 @@ nachher:
       }
     },
 
-`textOverflow: "none"` 
+`width` gibt die Breite der gesamten Legende an.  
+`itemWidth` gibt die Breite der einzelnen Legendeneinträge an. Um die Legendeneinträge in x Spalten anzuordnen sollte dieser Wert x-mal in width Platz haben. Je kleiner diese beiden Werte gewählt werden, desto näher sind die Legendeneinträge beieinander.
+`textOverflow: "none"` sorgt dafür, dass die Legendeneinträge nicht abgeschnitten werden. Dafür werden sie umgebrochen.
+`whiteSpace: "nowrap"` sorgt schliesslich dafür, dass die Legendeneinträge nicht umgebrochen werden.
