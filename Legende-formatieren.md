@@ -20,6 +20,6 @@ nachher:
     },
 
 `width` gibt die Breite der gesamten Legende an.  
-`itemWidth` gibt die Breite der einzelnen Legendeneinträge an. Um die Legendeneinträge in x Spalten anzuordnen sollte dieser Wert x-mal in width Platz haben. Je kleiner diese beiden Werte gewählt werden, desto näher sind die Legendeneinträge beieinander.
-`textOverflow: "none"` sorgt dafür, dass die Legendeneinträge nicht abgeschnitten werden. Dafür werden sie umgebrochen.
-`whiteSpace: "nowrap"` sorgt schliesslich dafür, dass die Legendeneinträge nicht umgebrochen werden.
+`itemWidth` gibt die Breite der einzelnen Legendeneinträge an. Um die Legendeneinträge in x Spalten anzuordnen sollte dieser Wert x-mal in width Platz haben. Je kleiner diese beiden Werte gewählt werden, desto näher sind die Legendeneinträge beieinander.  
+`textOverflow: "none"` sorgt dafür, dass die Legendeneinträge nicht abgeschnitten werden. Dafür werden sie umgebrochen.  
+`whiteSpace: "nowrap"` sorgt schliesslich dafür, dass die Legendeneinträge nicht umgebrochen werden.  
