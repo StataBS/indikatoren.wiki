@@ -1,4 +1,4 @@
-**Problem**: Die Legendeneinträge sind alle untereinander angeordnet, obwohl es eigentlich genügend Platz hätte, um sie in zwei Spalten anzuordnen.
+**Problem**: Die Legendeneinträge sind alle untereinander angeordnet, obwohl es eigentlich genügend Platz hätte, um sie in zwei Spalten anzuordnen. Dies ist vor allem dann der Fall, wenn mindestens ein Legendeneintrag sehr lang ist, da die Breite für alle Legendeneinträge gleich ist. 
 
 vorher:  
 ![image](https://user-images.githubusercontent.com/42339363/82870768-caed0900-9f30-11ea-9ca2-19d897a7d1e6.png)
