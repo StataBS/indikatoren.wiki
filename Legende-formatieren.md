@@ -15,6 +15,7 @@ nachher:
       }
     },
 
+### Erklärung:
 `width` gibt die Breite der gesamten Legende an.  
 `itemWidth` gibt die Breite der einzelnen Legendeneinträge an. Um die Legendeneinträge in x Spalten anzuordnen sollte dieser Wert x-mal in width Platz haben. Je kleiner diese beiden Werte gewählt werden, desto näher sind die Legendeneinträge beieinander.  
 `textOverflow: "none"` sorgt dafür, dass die Legendeneinträge nicht abgeschnitten werden. Stattdessen werden sie umgebrochen.  
