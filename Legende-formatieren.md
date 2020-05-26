@@ -6,11 +6,7 @@ vorher:
 nachher:  
 ![image](https://user-images.githubusercontent.com/42339363/82870685-ad1fa400-9f30-11ea-8c98-04bbb7899099.png)
 
-    "legend": {
-      enabled: true,
-      layout: "horizontal",
-      verticalAlign: "top",
-      align: "left",
+    legend: {
       itemWidth: 100,
       width: 220,
       itemStyle: {
@@ -21,5 +17,5 @@ nachher:
 
 `width` gibt die Breite der gesamten Legende an.  
 `itemWidth` gibt die Breite der einzelnen Legendeneinträge an. Um die Legendeneinträge in x Spalten anzuordnen sollte dieser Wert x-mal in width Platz haben. Je kleiner diese beiden Werte gewählt werden, desto näher sind die Legendeneinträge beieinander.  
-`textOverflow: "none"` sorgt dafür, dass die Legendeneinträge nicht abgeschnitten werden. Dafür werden sie umgebrochen.  
+`textOverflow: "none"` sorgt dafür, dass die Legendeneinträge nicht abgeschnitten werden. Stattdessen werden sie umgebrochen.  
 `whiteSpace: "nowrap"` sorgt schliesslich dafür, dass die Legendeneinträge nicht umgebrochen werden.  
