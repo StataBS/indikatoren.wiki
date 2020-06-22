@@ -1,4 +1,4 @@
-## Pyramiden-Grafiken: Daten-Spalten für die Darstellung in negative Werte umwandeln
+## Pyramiden-Grafiken: Datenspalten für die Darstellung in negative Werte umwandeln
 
 ### Erklärung:
 
