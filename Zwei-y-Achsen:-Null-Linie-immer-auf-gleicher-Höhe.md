@@ -2,7 +2,7 @@
 
 ### Erklärung:
 
-Wenn beide y-Achsen sowohl positive wie auch negative Werte abdecken sollen die 0-Linie identisch, d.h. auf gleicher Höhe liegen.
+Wenn beide y-Achsen sowohl positive wie auch negative Werte abdecken, dann sollen die 0-Linie identisch, d.h. auf gleicher Höhe liegen.
 
 
 ![9022](https://user-images.githubusercontent.com/20966212/85698601-1c78e700-b6db-11ea-9a09-3f97f860ed5b.png)
@@ -10,7 +10,7 @@ Wenn beide y-Achsen sowohl positive wie auch negative Werte abdecken sollen die 
 ### Lösung:
 Gefunden auf: http://jsfiddle.net/gh/get/jquery/1.7.2/highslide-software/highcharts.com/tree/master/samples/highcharts/studies/alignthresholds/
 
-Funktion, welche die Option `alignThresholds` für `yAxis` einführt.
+Funktion, welche die Option `alignThresholds: true` für `chart` einführt. `alignTicks: true` muss ebenfalls gesetzt sein.
 
 JS:
 
