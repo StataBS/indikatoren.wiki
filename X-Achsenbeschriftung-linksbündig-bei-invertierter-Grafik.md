@@ -16,3 +16,9 @@
             x: -4,
         }
     },
+
+### Erklärung:
+
+`reserveSpace` gibt der X-Achsenbeschriftung den nötigen Raum.
+`x` ermöglicht einen Abstand zwischen der X-Achsenbeschriftung und der X-Achse
+ 
