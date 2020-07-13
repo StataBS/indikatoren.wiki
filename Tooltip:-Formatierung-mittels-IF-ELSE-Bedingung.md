@@ -1,5 +1,9 @@
 ### Problem:  
-Werte, welche alle aus derselben Spalte des tsv stammen, sollen im Tooltip unterschiedlich formatiert sein (Nachkommastellen, Tausendertrennzeichen, Einheit, etc.).    
+Werte, welche alle aus derselben Spalte des tsv stammen und dort als Dezimalzahlen dargestellt sind, sollen im Tooltip unterschiedlich formatiert sein (Prozent- vs. Dezimalzahl, Anzahl Nachkommastellen, Tausendertrennzeichen, Einheit, etc.).  
+
+![image](https://user-images.githubusercontent.com/42339363/87339446-e8a91880-c546-11ea-94d0-ea4f7815cd27.png)
+![image](https://user-images.githubusercontent.com/42339363/87339707-4b021900-c547-11ea-9963-75f11fbc5fc4.png)
+
 
     tooltip: {
       padding: 0,
