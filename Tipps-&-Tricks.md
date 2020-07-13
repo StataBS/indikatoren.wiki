@@ -22,3 +22,6 @@ https://api.highcharts.com/highcharts/plotOptions
         yAxis: 0, // ...auf der linken y-Achse abbilden
       }
     },
+
+### Zahlen darstellen mit `Highcharts.NumberFormat`
+Highcharts.numberFormat((this.point.Wert), 0, '.', '')
