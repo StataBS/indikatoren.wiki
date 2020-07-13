@@ -1,8 +1,8 @@
 ### Problem:  
 Werte, welche alle aus derselben Spalte des tsv stammen und dort als Dezimalzahlen dargestellt sind, sollen im Tooltip unterschiedlich formatiert sein (Prozent- vs. Dezimalzahl, Anzahl Nachkommastellen, Tausendertrennzeichen, Einheit, etc.).  
 
-![image](https://user-images.githubusercontent.com/42339363/87341321-bea52580-c549-11ea-9de2-3d6460494923.png)
-![image](https://user-images.githubusercontent.com/42339363/87341456-f3b17800-c549-11ea-84cb-6c8ace69982d.png)
+![image](https://user-images.githubusercontent.com/42339363/87341660-4b4fe380-c54a-11ea-8e07-69104f9e56a9.png)
+![image](https://user-images.githubusercontent.com/42339363/87341747-69b5df00-c54a-11ea-8cf7-9e959eeff640.png)
 
 ### Lösung:
     data: {
