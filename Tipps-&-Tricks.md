@@ -25,7 +25,13 @@ https://api.highcharts.com/highcharts/plotOptions
 
 ### Zahlen formatieren mit `Highcharts.NumberFormat`
     Highcharts.numberFormat(number, decimals [, decimalPoint] [, thousandsSep])
-    `number:` Dargestellte Zahl
-    `decimals:` Anzahl der angezeigten Nachkommastellen.
-    `decimalPoint:` Verwendetes Dezimaltrennzeichen
-    `thousandsSep:` Verwendetes Tausendertrennzeichen
+`number:` Gib die zu formatierende Zahl an. Diese wird bspw. mit `this.value` abgerufen.  
+`decimals:` Definiert die Anzahl der angezeigten Nachkommastellen.  
+`decimalPoint:` Legt das zu verwendende Dezimaltrennzeichen fest.  
+`thousandsSep:` Legt das zu verwendende Tausendertrennzeichen fest.
+
+**Beispiel:**  
+
+    Highcharts.numberFormat(this.value, 1, '.', '') 
+ 
+Die Zahl wird mit einer Nachkommastelle angezeigt, hat als Dezimaltrennzeichen einen Punkt und kein Tausendertrennzeichen.
