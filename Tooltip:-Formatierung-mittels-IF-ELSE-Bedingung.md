@@ -41,4 +41,4 @@ Werte, welche alle aus derselben Spalte des tsv stammen und dort als Dezimalzahl
       }
     },
 ### Erklärung:  
-Es wird eine Variable w initialisiert. Dieser wird nun abhängig von der Kennzahl (Altersquotient, Vermögenssteuer, Baujahr, etc.) der formatierte Wert (mittels Highcharts.numberFormat) und eine allfällige Einheit zugewiesen. Mit `return` wird schliesslich der Tooltip (inkl. Variable w) ausgegeben.
+Es wird eine Variable w initialisiert. Dieser wird nun abhängig von der Kennzahl (Altersquotient, Vermögenssteuer, Baujahr, etc.) der formatierte Wert (mittels [Highcharts.numberFormat](https://github.com/StataBS/indikatoren/wiki/Tipps-&-Tricks#zahlen-formatieren-mit-highchartsnumberformat)) und eine allfällige Einheit zugewiesen. Mit `return` wird schliesslich der Tooltip (inkl. Variable w) ausgegeben.
