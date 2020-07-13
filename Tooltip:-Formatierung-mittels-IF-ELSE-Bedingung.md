@@ -4,7 +4,12 @@ Werte, welche alle aus derselben Spalte des tsv stammen und dort als Dezimalzahl
 ![image](https://user-images.githubusercontent.com/42339363/87339446-e8a91880-c546-11ea-94d0-ea4f7815cd27.png)
 ![image](https://user-images.githubusercontent.com/42339363/87339707-4b021900-c547-11ea-9963-75f11fbc5fc4.png)
 
-
+### Lösung:
+    data: {
+      seriesMapping: [
+        { x: 5, Wohnviertel: 8, y: 9, Wert: 4 }
+      ],
+     }
     tooltip: {
       padding: 0,
       useHTML: true,
@@ -35,3 +40,5 @@ Werte, welche alle aus derselben Spalte des tsv stammen und dort als Dezimalzahl
            this.point.y + '</b><br/>' + '</div>';
       }
     },
+### Erklärung:  
+Es wird eine Variable w initialisiert. Dieser wird nun abhängig von der Kennzahl (Altersquotient, Vermögenssteuer, Baujahr, etc.) der formatierte Wert (mittels Highcharts.numberFormat) und eine allfällige Einheit zugewiesen. Mit `return` wird schliesslich der Tooltip (inkl. Variable w) ausgegeben.
