@@ -23,5 +23,5 @@ https://api.highcharts.com/highcharts/plotOptions
       }
     },
 
-### Zahlen darstellen mit `Highcharts.NumberFormat`
+### Zahlen formatieren mit `Highcharts.NumberFormat`
 Highcharts.numberFormat((this.point.Wert), 0, '.', '')
