@@ -24,4 +24,4 @@ https://api.highcharts.com/highcharts/plotOptions
     },
 
 ### Zahlen formatieren mit `Highcharts.NumberFormat`
-Highcharts.numberFormat((this.point.Wert), 0, '.', '')
+Highcharts.numberFormat(Wert, Nachkommastellen, Dezimaltrennzeichen, Tausendertrennzeichen)
