@@ -1,3 +1,6 @@
+### Problem:  
+Werte, welche alle aus derselben Spalte des tsv stammen, sollen im Tooltip unterschiedlich formatiert sein (Nachkommastellen, Tausendertrennzeichen, Einheit, etc.).    
+
     tooltip: {
       padding: 0,
       useHTML: true,
