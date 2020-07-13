@@ -25,3 +25,7 @@ https://api.highcharts.com/highcharts/plotOptions
 
 ### Zahlen formatieren mit `Highcharts.NumberFormat`
     Highcharts.numberFormat(number, decimals [, decimalPoint] [, thousandsSep])
+    `number:` dargestellte Zahl
+    `decimals:` Anzahl der angezeigten Nachkommastellen.
+    `decimalPoint:` verwendetes Dezimaltrennzeichen
+    `thousandsSep:` verwendetes Tausendertrennzeichen
