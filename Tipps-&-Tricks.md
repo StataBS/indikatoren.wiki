@@ -27,8 +27,8 @@ https://api.highcharts.com/highcharts/plotOptions
     Highcharts.numberFormat(number, decimals [, decimalPoint] [, thousandsSep])
 `number:` Gibt die zu formatierende Zahl an.  
 `decimals:` Definiert die Anzahl der angezeigten Nachkommastellen.  
-`decimalPoint:` Legt das zu verwendende Dezimaltrennzeichen fest.  
-`thousandsSep:` Legt das zu verwendende Tausendertrennzeichen fest.
+`decimalPoint:` Legt das zu verwendende Dezimaltrennzeichen fest (optional).  
+`thousandsSep:` Legt das zu verwendende Tausendertrennzeichen fest (optional).
 
 **Beispiel:**  
 
