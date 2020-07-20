@@ -42,4 +42,4 @@ Werte, welche alle aus derselben Spalte des tsv stammen und dort als Dezimalzahl
 		},
 
 ### Erklärung:  
-Abhängig vom Namen der Datenreihe (`this.point.name`) wird der Tooltip-Wert anders formatiert (siehe [Highcharts.numberFormat](https://github.com/StataBS/indikatoren/wiki/Tipps-&-Tricks#zahlen-formatieren-mit-highchartsnumberformat)) und eine allfällige Einheit zugewiesen. Mit `return` wird schliesslich der angepasste Tooltip ausgegeben.
+Abhängig vom Namen der Datenreihe `this.point.name` wird der Tooltip-Wert `this.point.Wert` anders formatiert (siehe [Highcharts.numberFormat](https://github.com/StataBS/indikatoren/wiki/Tipps-&-Tricks#zahlen-formatieren-mit-highchartsnumberformat)) und eine allfällige Einheit zugewiesen. Mit `return` wird schliesslich der angepasste Tooltip ausgegeben.
