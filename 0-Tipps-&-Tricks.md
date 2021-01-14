@@ -1,7 +1,7 @@
 ## Allgemeine Tipps und Tricks
 
-### Visual Studio: Code einrücken mit Ctrl + Shift + F
-In *Visual Studio Code* kann Programmiercode automatisch schön eingerückt werden mit der Tastenkombination Ctrl + Shift + F
+### Visual Studio: Code einrücken mit Shift + Alt + F
+In *Visual Studio Code* kann Programmiercode automatisch schön eingerückt werden mit der Tastenkombination Shift + Alt + F
 
 ### Highcharts: Redundanten code in `chart.series` vermeiden
 In `chart.plotOptions` können allgemeine Regeln für alle `series` definiert werden, auch für unterschiedliche Diagramm-Typen. Bei den einzelnen `series` müssen dann nur noch explizite Abweichungen aufgeführt werden (im Bsp. unten z.B. `type`, `color` und `visible: true`).
