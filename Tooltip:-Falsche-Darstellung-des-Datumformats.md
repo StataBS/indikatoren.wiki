@@ -1,5 +1,3 @@
-## Tooltip: Falsche Darstellung des Datumformats 
-
 **Problem:**  
 Bei den Daten vor 1900 wurde die Jahresangabe des Datums nicht korrekt dargestellt: 
 
