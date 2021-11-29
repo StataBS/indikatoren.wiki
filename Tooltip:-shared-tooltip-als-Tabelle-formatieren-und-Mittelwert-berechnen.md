@@ -26,3 +26,26 @@
     },
 
 Bsp: https://statabs.github.io/indikatoren/chart-details.html?id=6151
+
+
+
+***
+
+**Alternative**
+
+Falls nur die Summe berechnet werden soll:
+
+![grafik](https://user-images.githubusercontent.com/20966212/143879507-639e3d18-cd63-4e42-b708-3060534392a4.png)
+
+    tooltip: {
+      shared: true,
+      useHTML: true,
+      followPointer: true,
+      headerFormat: "<table>",
+      pointFormat: '<tr><td><span style="color:{series.color}">\u25CF</span> {series.name}:</td>'
+        + '<td style="text-align:right">&nbsp;<b>{point.y}</b></td>'
+        + '<td style="text-align:right">&nbsp;({point.percentage:,.1f}%)</td></tr>',
+      footerFormat: '<tr><td>Total: </td><td><b>{point.total:,.0f}</b></td><td></td></tr></table>',
+    },
+
+Bsp: https://statabs.github.io/indikatoren/chart-details.html?id=9368
