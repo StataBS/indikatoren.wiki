@@ -1,6 +1,9 @@
 ## Dickere 0-Linie
 
-Wenn die y-Achse sowohl positive als auch negative Werte abdeckt wird die 0-Linie (oder z.B. auch die 100-Linie bei indexierten Grafiken) zur besseren Orientierung hervorgehoben:
+**Darf nur in Ausnahmefällen angewandt werden. Gemäss Formaler Redaktion (Stand 1.7.2021): "1 Pt-0-Linien sind nur erlaubt, wenn aufgrund des Farbverlaufs bei Grafiken mit negativem und positivem Wertebereich die Achse ansonsten nicht sichtbar ist"**
+
+
+Wenn die y-Achse sowohl positive als auch negative Werte abdeckt kann die 0-Linie (oder z.B. auch die 100-Linie bei indexierten Grafiken) zur besseren Orientierung hervorgehoben werden:
 
     yAxis:{
         plotLines: [{
