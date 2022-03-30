@@ -7,7 +7,10 @@
 ![grafik](https://user-images.githubusercontent.com/20966212/82816607-bca0dd80-9e9b-11ea-9d3f-c2fa1ae8a0f2.png)
 
 
-    //Anzahl Labels (z.B. 10 Jahre) fix definiert, auch beim zoomen
+
+    //starte Beschriftung immer rechts
+
+    //Variante 1: Anzahl Labels (z.B. 10 Jahre) fix definiert, auch beim zoomen
     xAxis: {
         var maxlabels = 10,
           ext = this.getExtremes(),
@@ -19,7 +22,7 @@
     },
 
 
-    //für beliebige Intervalle, startet Beschriftung immer rechts: 
+    //Variante 2: für beliebige, fixe Intervalle (unschön beim zoomen): 
 
 	xAxis: {
 		tickPositioner: function () {
