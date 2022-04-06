@@ -12,6 +12,7 @@
 
     //Variante 1: Anzahl Labels (z.B. 10 Jahre) fix definiert, auch beim zoomen
     xAxis: {
+      tickPositioner: function () {
         var maxlabels = 10,
           ext = this.getExtremes(),
           i = Math.round(ext.max),
@@ -19,6 +20,7 @@
           pos = [i];
         while (i >= ext.min) pos.unshift(i = i - interval);
         return pos;
+      }
     },
 
 
