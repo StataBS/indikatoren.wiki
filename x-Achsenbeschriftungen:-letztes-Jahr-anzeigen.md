@@ -12,6 +12,7 @@
 
     //Variante 1: Anzahl Labels (z.B. 10 Jahre) fix definiert, auch beim zoomen
     xAxis: {
+      type: "category", /* muss "category" sein, sonst funktioniert es nicht richtig */
       tickPositioner: function () {
         var maxlabels = 10,
           ext = this.getExtremes(),
@@ -38,4 +39,4 @@
 	},
 
 **Beispiel**  
-5793
+https://statabs.github.io/indikatoren/chart-details.html?hideHeader=false&id=5793
