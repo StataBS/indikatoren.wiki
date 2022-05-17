@@ -12,7 +12,7 @@
 
     //Variante 1: Anzahl Labels (z.B. 10 Jahre) fix definiert, auch beim zoomen
     xAxis: {
-      type: "category", /* muss "category" sein, sonst funktioniert es nicht richtig */
+      type: "category", /* ausprobieren, ob "category" oder nicht - hat Auswirkung auf den Abstand der letzten Jahreszahl zu rechten Rand */
       tickPositioner: function () {
         var maxlabels = 10,
           ext = this.getExtremes(),
