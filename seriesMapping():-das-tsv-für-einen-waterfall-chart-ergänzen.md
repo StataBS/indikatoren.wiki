@@ -23,7 +23,7 @@ Bei der Chart-Programmierung ohne externes tsv-File würde dies direkt im js-Fil
           "color": "#FABD24"
         }
 ```  
-Bei uns ist das so nicht ohne weiteres möglich, da die im js-File definierten data-Optionen bei uns durch die Werte aus dem tsv überschrieben werden. Die Daten aus dem tsv können aber mittels `seriesMapping()` entsprechend ergänzt werden. Damit die Information für `isSum` und `color` nicht direkt ins tsv geschrieben werden muss, lässt sich das tsv direkt im js-File mittels `parsed` um zwei weitere Spalten ergänzen:
+In der StatA-Highcharts-Umgebung ist das so nicht ohne weiteres möglich, da die im js-File definierten data-Optionen durch die Werte aus dem tsv überschrieben werden. Die Daten aus dem tsv können aber mittels `seriesMapping()` entsprechend ergänzt werden. Damit die Information für `isSum` und `color` nicht direkt ins tsv geschrieben werden muss, lässt sich das tsv direkt im js-File mittels `parsed` um zwei weitere Spalten ergänzen:
 
 ```
         data: {
