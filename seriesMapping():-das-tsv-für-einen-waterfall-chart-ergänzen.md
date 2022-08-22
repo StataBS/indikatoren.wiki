@@ -1,5 +1,5 @@
 Beispiel: waterfall chart  
-<img width="255" alt="image" src="https://user-images.githubusercontent.com/42339363/185892706-2c698c8b-6517-491f-b19d-eadb8e8dfe93.png">
+<img width="510" alt="image" src="https://user-images.githubusercontent.com/42339363/185892706-2c698c8b-6517-491f-b19d-eadb8e8dfe93.png">
 
 Für gewisse Chart-Typen müssen den einzelnen Datenpunkten spezifische Optionen mitgegeben werden. Für den waterfall chart müssen die Daten aus dem tsv um die Optionen `isSum` und `color` ergänzt werden:
 * Der Datenpunkt, welcher eine Summe und keine Abweichung darstellen soll, ist um `isSum:true` zu ergänzen. In diesem Fall ist das der Wert für 2021.
