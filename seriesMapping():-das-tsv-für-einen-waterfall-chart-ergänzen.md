@@ -33,13 +33,10 @@ In der StatA-Highcharts-Umgebung ist das so nicht ohne weiteres möglich, da die
                 }
             ],
             parsed: function (columns) {
-                //define isSum by entry in first column
                 var isSum = columns[0].map(function (val, i, arr) {
-                    //column name
                     if (i == 0) {
                         val = 'isSum';
                     }
-                    //column value
                     else {
                         switch (val) {
                             case columns[0].slice(-1)[0]: val = true; break;
@@ -48,13 +45,10 @@ In der StatA-Highcharts-Umgebung ist das so nicht ohne weiteres möglich, da die
                     }
                     return val;
                 });
-                //define color by entry in first column
                 var color = columns[0].map(function (val, i, arr) {
-                    //column name
                     if (i == 0) {
                         val = 'color';
                     }
-                    //column value
                     else {
                         switch (val) {
                             case columns[0].slice(-1)[0]: val = '#FABD24'; break;
