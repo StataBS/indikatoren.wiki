@@ -11,6 +11,7 @@ Für die Datenreihe, welche mit Punkten dargestellt werden soll, `type: line` an
       }
 ```
 ```
+"series": [
 {
         "color": "#000000",
         "type": "line",
@@ -27,5 +28,6 @@ Für die Datenreihe, welche mit Punkten dargestellt werden soll, `type: line` an
           }
         }
       },
+   ],
 ```
 <img alt="image" src="https://user-images.githubusercontent.com/42339363/189625949-1b0fe98a-45ac-4b8e-b230-3b92ae812cbb.png">
