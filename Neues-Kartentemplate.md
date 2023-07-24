@@ -6,7 +6,7 @@ Example: Indicator 7575, based on template mappieGemeindenBSBL.js and geojson Ge
 - name it **NEW_NAME**.json (replace **NEW_NAME** with a descriptive name) 
 - make sure that:
   - coordinates are in EPSG:2056 (LV95)
-  - file includes the "crs" and "hc-transform" elements:
+  - file includes the `crs` and `hc-transform` elements:
 
 		"crs" : {
 			"type" : "name",
@@ -21,7 +21,7 @@ Example: Indicator 7575, based on template mappieGemeindenBSBL.js and geojson Ge
 		},
 
 
-  - "properties" is structured this way, where "GeoID" is a unique ID for joins, "GeoName" is the name of the geographical entity and "lon" and "lat" are the centerpoint-coordinates in WGS84:
+  - `properties` is structured this way, where `GeoID` is a unique ID for joins, `GeoName` is the name of the geographical entity and `lon` and `lat` are the centerpoint-coordinates in WGS84:
 
 			"properties" : {
 				"GeoID" : 2701,
@@ -30,14 +30,14 @@ Example: Indicator 7575, based on template mappieGemeindenBSBL.js and geojson Ge
 				"lat" : 47.55489
 			}
 
-- copy geojson-content to a JS-File named the same, but with extension ".js"
-  - add first row: "var geojson_**NEW_NAME** = " 
-  - add last row: "; var **NEW_NAME** = Highcharts.geojson(geojson_**NEW_NAME**, 'map');"
-- add to "createChartConfigs.js": "var geojson_**NEW_NAME** = JSON.parse(fs.readFileSync('geojson/**NEW_NAME**.json'));"
-- add "<script src="geojson/**NEW_NAME**.js"></script>" to index.html, chart-dev.html, chart.html, chart-details.html
+- copy geojson-content to a JS-File named the same, but with extension `.js`
+  - add first row: `var geojson_**NEW_NAME** = ` 
+  - add last row: `; var **NEW_NAME** = Highcharts.geojson(geojson_**NEW_NAME**, 'map');`
+- to "createChartConfigs.js" add `var geojson_**NEW_NAME** = JSON.parse(fs.readFileSync('geojson/**NEW_NAME**.json'));`
+- to index.html, chart-dev.html, chart.html, chart-details.html add `<script src="geojson/**NEW_NAME**.js"></script>` 
 
 ## 2) copy an existing js-template (e.g. mappieGemeindenBSBL.js) and adapt it:
-- in "beforeSeries:" change "mapData" and "data" (add -999 for each polygon). Do not touch "joinBy" and "keys":
+- in `beforeSeries:` change `mapData` and `data` (add -999 for each polygon). Do not touch `joinBy` and `keys`:
 
 		beforeSeries: [
 			{
@@ -56,7 +56,7 @@ Example: Indicator 7575, based on template mappieGemeindenBSBL.js and geojson Ge
 - default tsv-structure: first column = GeoID, second = choroplethe, 3rd = bubble
 
 ## 4) create JS-file (copy e.g. 7575.js) and adapt it:
-- only adapt "data" if TSV-structure is different from default (see above):
+- only adapt `data` if TSV-structure is different from default (see above):
 
 		"data": {
 			"seriesMapping": [
@@ -71,7 +71,7 @@ Example: Indicator 7575, based on template mappieGemeindenBSBL.js and geojson Ge
 			]
 		},
 
-- adapt "mapData" and "name" in "series": 
+- in `series` adapt `mapData` and `name`: 
 
 		"series": [
 			{
@@ -84,7 +84,7 @@ Example: Indicator 7575, based on template mappieGemeindenBSBL.js and geojson Ge
 				...
 			},
 
-- change choroplethe "tooltip" if necessary:
+- change choroplethe `tooltip` if necessary:
 
 			//choroplethe-tooltip
 			tooltip: {
