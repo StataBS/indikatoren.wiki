@@ -2,7 +2,7 @@ Example: Indicator 7575, based on template mappieGemeindenBSBL.js and geojson Ge
 
 
 ## 1) Create Geojson:
-- from SHP-File via e.g. FME (ask Björn)
+- from SHP-File via e.g. FME (ask Björn. see e.g. ..\9_GIS\7_Datenprozessierung\FME\gemeindenBSBL_shapefile2geojson4highcharts.fmw)
 - name it **NEW_NAME**.json (replace **NEW_NAME** with a descriptive name) 
 - make sure that:
   - coordinates are in EPSG:2056 (LV95)
