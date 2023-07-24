@@ -1,10 +1,11 @@
 Example: Indicator 7575, based on template mappieGemeindenBSBL.js and geojson GemeindenBSBL_EPSG_2056.js resp. GemeindenBSBL_EPSG_2056.json
 
 
-1) Create Geojson [NEW_NAME].json (replace [NEW_NAME] with a descriptive name) from SHP-File via e.g. FME. Make sure that:
+## 1) Create Geojson from SHP-File via e.g. FME. Make sure that:
+- name is ##NEW_NAME##.json (replace ##NEW_NAME## with a descriptive name) 
 - coordinates are in EPSG:2056 (LV95)
 - file includes the "crs" and "hc-transform" elements (copy from existing examples)
-- "properties" is structured this way, where GeoID is a unique ID for joins, GeoName is the name of the geographical entity and lon and lat are the centerpoint-coordinates in WGS84:
+- "properties" is structured this way, where "GeoID" is a unique ID for joins, "GeoName" is the name of the geographical entity and "lon" and "lat" are the centerpoint-coordinates in WGS84:
 
 			"properties" : {
 				"GeoID" : 2701,
@@ -14,9 +15,77 @@ Example: Indicator 7575, based on template mappieGemeindenBSBL.js and geojson Ge
 			}
 
 - copy geojson-content to a JS-File named the same, but with extension ".js"
-- add first row: "var geojson_[NEW_NAME] = " 
-- add last row: "; var [NEW_NAME] = Highcharts.geojson(geojson_[NEW_NAME], 'map');"
-- add to "createChartConfigs.js": "var geojson_[NEW_NAME] = JSON.parse(fs.readFileSync('geojson/[NEW_NAME].json'));"
+- add first row: "var geojson_##NEW_NAME## = " 
+- add last row: "; var ##NEW_NAME## = Highcharts.geojson(geojson_##NEW_NAME##, 'map');"
+- add to "createChartConfigs.js": "var geojson_##NEW_NAME## = JSON.parse(fs.readFileSync('geojson/##NEW_NAME##.json'));"
 
-3) copy an existing js-template (mappieGemeindenBSBL.js) and adapt it:
-- beforeSeries: [ mapData: [NEW_NAME]
+## 2) copy an existing js-template (e.g. mappieGemeindenBSBL.js) and adapt it:
+- in "beforeSeries:" change "mapData" and "data" (add -999 for each polygon). Do not touch "joinBy" and "keys":
+
+		beforeSeries: [
+			{
+			...
+			"mapData": geojson_##NEW_NAME##,
+			"joinBy": ['GeoID', 'GeoID'],
+			"keys": ['GeoID', 'value'],
+			...
+			"data": [
+				[2701, -999],
+				[2702, -999],
+				[2703, -999],
+				[2761, -999],
+				...
+## 3) create TSV
+- default tsv-structure: first column = GeoID, second = choroplethe, 3rd = bubble
+
+## 4) create JS-file (copy e.g. 7575.js) and adapt it:
+- only adapt "data" if TSV-structure is different from default (see above):
+
+		"data": {
+			"seriesMapping": [
+				{
+					//1st series: y values from column 3
+					y: 3
+				},
+				{
+					//2nd series: use y values from column 2
+					y: 2
+				}
+			]
+		},
+
+- adapt "mapData" and "name" in "series": 
+
+		"series": [
+			{
+				name: "Gemeinden", //use descriptiv name
+				...
+				mapData: geojson_##NEW_NAME##,
+				...
+				joinBy: ['GeoID', 'GeoID'],
+				keys: ['GeoID', 'value'],
+				...
+			},
+
+- change choroplethe "tooltip" if necessary:
+
+			//choroplethe-tooltip
+			tooltip: {
+				//headerFormat: '<span style="color:{point.color}">\u25CF</span> <span style="font-size: 10px"> Leerwohnungsquote </span><br/>',
+				pointFormatter: function () {
+				return this.properties.GeoName + ': <b>' + Highcharts.numberFormat((this.value), 3) + '  </b><br/>';
+			},
+
+- adapt "charts", make sure the right series are selected. Also adapt legend settings etc. (more or less self-explaining):
+
+		chart: {
+			events: {
+				load: function (e) {
+
+					...
+
+					var choroplethSeries = chart.series[1];
+					var pieSizeSeries = chart.series[2];
+					
+					...
+
