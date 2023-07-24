@@ -2,7 +2,7 @@ Example: Indicator 7575, based on template mappieGemeindenBSBL.js and geojson Ge
 
 
 ## 1) Create Geojson from SHP-File via e.g. FME. Make sure that:
-- name is ##NEW_NAME##.json (replace ##NEW_NAME## with a descriptive name) 
+- name it ##NEW_NAME##.json (replace ##NEW_NAME## with a descriptive name) 
 - coordinates are in EPSG:2056 (LV95)
 - file includes the "crs" and "hc-transform" elements (copy from existing examples)
 - "properties" is structured this way, where "GeoID" is a unique ID for joins, "GeoName" is the name of the geographical entity and "lon" and "lat" are the centerpoint-coordinates in WGS84:
