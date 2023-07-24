@@ -1,25 +1,27 @@
 Example: Indicator 7575, based on template mappieGemeindenBSBL.js and geojson GemeindenBSBL_EPSG_2056.js resp. GemeindenBSBL_EPSG_2056.json
 
 
-## 1) Create Geojson from SHP-File via e.g. FME. Make sure that:
-- name it ##NEW_NAME##.json (replace ##NEW_NAME## with a descriptive name) 
-- coordinates are in EPSG:2056 (LV95)
-- file includes the "crs" and "hc-transform" elements:
+## 1) Create Geojson:
+- from SHP-File via e.g. FME (ask Björn)
+- name it **NEW_NAME**.json (replace **NEW_NAME** with a descriptive name) 
+- make sure that:
+  - coordinates are in EPSG:2056 (LV95)
+  - file includes the "crs" and "hc-transform" elements:
 
-	"crs" : {
-		"type" : "name",
-		"properties" : {
-			"name" : "EPSG:2056"
-		}
-	},
-	"hc-transform": {
-		"default": {
-			"crs": "+proj=somerc +lat_0=46.95240555555556 +lon_0=7.439583333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs"
-		}
-	},
+		"crs" : {
+			"type" : "name",
+			"properties" : {
+				"name" : "EPSG:2056"
+			}
+		},
+		"hc-transform": {
+			"default": {
+				"crs": "+proj=somerc +lat_0=46.95240555555556 +lon_0=7.439583333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs"
+			}
+		},
 
 
-- "properties" is structured this way, where "GeoID" is a unique ID for joins, "GeoName" is the name of the geographical entity and "lon" and "lat" are the centerpoint-coordinates in WGS84:
+  - "properties" is structured this way, where "GeoID" is a unique ID for joins, "GeoName" is the name of the geographical entity and "lon" and "lat" are the centerpoint-coordinates in WGS84:
 
 			"properties" : {
 				"GeoID" : 2701,
@@ -29,9 +31,10 @@ Example: Indicator 7575, based on template mappieGemeindenBSBL.js and geojson Ge
 			}
 
 - copy geojson-content to a JS-File named the same, but with extension ".js"
-- add first row: "var geojson_##NEW_NAME## = " 
-- add last row: "; var ##NEW_NAME## = Highcharts.geojson(geojson_##NEW_NAME##, 'map');"
-- add to "createChartConfigs.js": "var geojson_##NEW_NAME## = JSON.parse(fs.readFileSync('geojson/##NEW_NAME##.json'));"
+  - add first row: "var geojson_**NEW_NAME** = " 
+  - add last row: "; var **NEW_NAME** = Highcharts.geojson(geojson_**NEW_NAME**, 'map');"
+- add to "createChartConfigs.js": "var geojson_**NEW_NAME** = JSON.parse(fs.readFileSync('geojson/**NEW_NAME**.json'));"
+- add "<script src="geojson/**NEW_NAME**.js"></script>" to index.html, chart-dev.html, chart.html, chart-details.html
 
 ## 2) copy an existing js-template (e.g. mappieGemeindenBSBL.js) and adapt it:
 - in "beforeSeries:" change "mapData" and "data" (add -999 for each polygon). Do not touch "joinBy" and "keys":
@@ -39,7 +42,7 @@ Example: Indicator 7575, based on template mappieGemeindenBSBL.js and geojson Ge
 		beforeSeries: [
 			{
 			...
-			"mapData": geojson_##NEW_NAME##,
+			"mapData": geojson_**NEW_NAME**,
 			"joinBy": ['GeoID', 'GeoID'],
 			"keys": ['GeoID', 'value'],
 			...
@@ -74,7 +77,7 @@ Example: Indicator 7575, based on template mappieGemeindenBSBL.js and geojson Ge
 			{
 				name: "Gemeinden", //use descriptiv name
 				...
-				mapData: geojson_##NEW_NAME##,
+				mapData: geojson_**NEW_NAME**,
 				...
 				joinBy: ['GeoID', 'GeoID'],
 				keys: ['GeoID', 'value'],
