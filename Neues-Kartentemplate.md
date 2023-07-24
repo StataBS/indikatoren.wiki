@@ -53,7 +53,10 @@ Example: Indicator 7575, based on template mappieGemeindenBSBL.js and geojson Ge
 				[2761, -999],
 				...
 ## 3) create TSV
-- default tsv-structure: first column = GeoID, second = choroplethe, 3rd = bubble
+- default tsv-structure: 
+  - first column = `GeoID` (**name it that way for joining-reasons!**)
+  - second column = choroplethe-data
+  - third column = bubble-data
 
 ## 4) create JS-file (copy e.g. 7575.js) and adapt it:
 - only adapt `data` if TSV-structure is different from default (see above):
