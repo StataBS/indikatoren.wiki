@@ -1,6 +1,5 @@
 Example: Indicator 7575, based on template mappieGemeindenBSBL.js and geojson GemeindenBSBL_EPSG_2056.js resp. GemeindenBSBL_EPSG_2056.json
 
-
 ## 1) Create Geojson:
 - from SHP-File via e.g. FME (ask Björn. see e.g. ..\9_GIS\7_Datenprozessierung\FME\gemeindenBSBL_shapefile2geojson4highcharts.fmw)
 - name it **NEW_NAME**.json (replace **NEW_NAME** with a descriptive name) 
@@ -109,3 +108,7 @@ Example: Indicator 7575, based on template mappieGemeindenBSBL.js and geojson Ge
 					
 					...
 
+## 5) Make sure all changed files are in Master
+Check with git-admin how to merge changed files to master branch (js-template, geoJSON (*.json & *.js), index.html, chart-dev.html, chart.html, chart-details.html, createChartConfigs.js)
+
+Access-App: add new template to list of templates --> LC
