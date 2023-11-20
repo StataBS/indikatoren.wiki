@@ -32,7 +32,7 @@ Example: Indicator 7575, based on template mappieGemeindenBSBL.js and geojson Ge
 - copy geojson-content to a JS-File named the same, but with extension `.js`
   - add first row: `var geojson_**NEW_NAME** = ` 
   - add last row: `; var **NEW_NAME** = Highcharts.geojson(geojson_**NEW_NAME**, 'map');`
-- to "createChartConfigs.js" add `var geojson_**NEW_NAME** = JSON.parse(fs.readFileSync('geojson/**NEW_NAME**.json'));`
+- to "createChartConfigs.js" add `var geojson_**NEW_NAME** = JSON.parse(fs.readFileSync('geojson/**NEW_NAME**.json'));` and three times `, geojson_**NEW_NAME**: geojson_**NEW_NAME**`
 - to index.html, chart-dev.html, chart.html, chart-details.html add `<script src="geojson/**NEW_NAME**.js"></script>` 
 
 ## 2) copy an existing js-template (e.g. mappieGemeindenBSBL.js) and adapt it:
