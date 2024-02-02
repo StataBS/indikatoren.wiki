@@ -31,3 +31,5 @@ Bei Bar Charts mit Konfidenzintervallen sind die Konfidenzintervalle in einer se
 
 
 ![image](https://github.com/StataBS/indikatoren/assets/148751609/5b966447-5df7-4eba-833a-71fe4e01c5c2)
+
+https://statabs.github.io/indikatoren/chart-details.html?id=6435
