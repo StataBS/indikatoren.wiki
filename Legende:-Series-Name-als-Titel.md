@@ -30,7 +30,7 @@ Für den Legenden-Titel wird der zweite Teil, für die Items nur die ersten Teil
     },
     legend: {
       title: {
-        text: ' ', //muss gesetzt werden, wird via chart.events.load bearbeitet
+        text: '-<br>-', //pro <br> in chart.events.load ein <br> hier als Platzhalter, sonst springt die Legende beim anklicken
         style: {
           fontWeight: 'normal',
           lineHeight: 18
@@ -42,3 +42,4 @@ Für den Legenden-Titel wird der zweite Teil, für die Items nur die ersten Teil
     }
 
 Bsp. https://statabs.github.io/indikatoren/chart-details.html?id=9022
+Bsp. https://statabs.github.io/indikatoren/chart-details.html?id=15653
