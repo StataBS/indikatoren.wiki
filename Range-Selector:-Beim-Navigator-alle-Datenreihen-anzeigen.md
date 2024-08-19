@@ -7,6 +7,14 @@ Alle Datenreihen im Navigator anzeigen lassen.
 ![image](https://user-images.githubusercontent.com/42339363/128701943-2e8ce0b6-cf0d-40b6-a64c-0318401396a1.png)
 
 ### Lösung:
+    "plotOptions": {
+        "series": {
+            showInNavigator: true
+        }
+    }
+
+oder: 
+
     series: [
         {
           showInNavigator: true
