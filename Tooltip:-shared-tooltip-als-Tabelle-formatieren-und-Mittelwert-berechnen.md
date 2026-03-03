@@ -41,11 +41,12 @@ Falls nur die Summe berechnet werden soll:
       shared: true,
       useHTML: true,
       followPointer: true,
+      outside: true,
       headerFormat: "<table>",
-      pointFormat: '<tr><td><span style="color:{series.color}">\u25CF</span> {series.name}:</td>'
+      pointFormat: '<tr><td><span style="color:{series.color}">\u25CF</span> {series.name}:&nbsp;</td>'
         + '<td style="text-align:right">&nbsp;<b>{point.y}</b></td>'
         + '<td style="text-align:right">&nbsp;({point.percentage:,.1f}%)</td></tr>',
-      footerFormat: '<tr><td>Total: </td><td><b>{point.total:,.0f}</b></td><td></td></tr></table>',
+      footerFormat: '<tr><td><span style="color:transparent">\u25CF</span> Total: </td><td><b>{point.total:,.0f}</b></td></tr></table>',
     },
 
 Bsp: https://statabs.github.io/indikatoren/chart-details.html?id=9368
